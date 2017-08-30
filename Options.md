@@ -1,1 +1,1 @@
-Moved to [configuration](https://www.electron.build/configuration/configuration) on [electron.build](https://electron.build/configuration/configuration) site.
+Moved to [Configuration](https://www.electron.build/configuration/configuration) on [electron.build](https://electron.build/configuration/configuration) site.
