@@ -1,22 +1,4 @@
-**Basics**
+We've Moved!
+------------
 
-* [[Options]]
-* [[Icons]]
-* [[Auto Update]]
-* [[Code Signing]]
-* [[Publishing Artifacts]]
-* [[Multi Platform Build]]
-* [[NSIS]]
-* [[Docker]]
-* [[Donations]]
-
-**Tutorials**
-
-* [[Loading App Dependencies Manually]]
-* [[Two package.json Structure]]
-* [[macOS Kernel Extensions]]
-
-**Programmatic API**
-
-* [[electron-builder]]
-* [[electron-publish]]
+The electron-builder wiki is now on [electron.build](https://electron.build/) site.
